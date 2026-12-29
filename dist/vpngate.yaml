@@ -11,10 +11,10 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- name: VPNGate-JP-121.80.99.217
+- name: VPNGate-JP-180.146.49.167
   type: openvpn
-  server: 121.80.99.217
-  port: 1726
+  server: 180.146.49.167
+  port: 1792
   proto: udp
   username: vpn
   password: vpn
@@ -24,10 +24,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-KR-61.75.19.150
+- name: VPNGate-HR-150.40.105.24
   type: openvpn
-  server: 61.75.19.150
-  port: 52264
+  server: 150.40.105.24
+  port: 443
   proto: udp
   username: vpn
   password: vpn
@@ -37,10 +37,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-182.170.170.150
+- name: VPNGate-DE-5.175.252.2
   type: openvpn
-  server: 182.170.170.150
-  port: 1841
+  server: 5.175.252.2
+  port: 39491
   proto: udp
   username: vpn
   password: vpn
@@ -50,10 +50,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-112.69.10.38
+- name: VPNGate-JP-131.147.221.99
   type: openvpn
-  server: 112.69.10.38
-  port: 1890
+  server: 131.147.221.99
+  port: 1195
   proto: udp
   username: vpn
   password: vpn
@@ -63,10 +63,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-219.104.84.18
+- name: VPNGate-TW-114.43.172.8
   type: openvpn
-  server: 219.104.84.18
-  port: 1926
+  server: 114.43.172.8
+  port: 995
   proto: udp
   username: vpn
   password: vpn
@@ -76,10 +76,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-182.166.27.77
+- name: VPNGate-JP-110.67.129.31
   type: openvpn
-  server: 182.166.27.77
-  port: 1898
+  server: 110.67.129.31
+  port: 1412
   proto: udp
   username: vpn
   password: vpn
@@ -89,10 +89,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-153.137.133.180
+- name: VPNGate-US-64.44.31.151
   type: openvpn
-  server: 153.137.133.180
-  port: 1817
+  server: 64.44.31.151
+  port: 443
   proto: udp
   username: vpn
   password: vpn
@@ -102,10 +102,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-111.234.171.25
+- name: VPNGate-US-192.184.239.25
   type: openvpn
-  server: 111.234.171.25
-  port: 1910
+  server: 192.184.239.25
+  port: 1417
   proto: udp
   username: vpn
   password: vpn
@@ -115,10 +115,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-39.110.15.218
+- name: VPNGate-JP-43.233.167.115
   type: openvpn
-  server: 39.110.15.218
-  port: 1517
+  server: 43.233.167.115
+  port: 995
   proto: udp
   username: vpn
   password: vpn
@@ -128,10 +128,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-FR-88.187.43.71
+- name: VPNGate-JP-116.12.3.63
   type: openvpn
-  server: 88.187.43.71
-  port: 1789
+  server: 116.12.3.63
+  port: 1357
   proto: udp
   username: vpn
   password: vpn
@@ -141,10 +141,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-133.123.1.153
+- name: VPNGate-TH-27.130.209.204
   type: openvpn
-  server: 133.123.1.153
-  port: 1487
+  server: 27.130.209.204
+  port: 1552
   proto: udp
   username: vpn
   password: vpn
@@ -167,10 +167,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-TH-124.120.20.23
+- name: VPNGate-JP-110.1.221.88
   type: openvpn
-  server: 124.120.20.23
-  port: 1665
+  server: 110.1.221.88
+  port: 1705
   proto: udp
   username: vpn
   password: vpn
@@ -180,10 +180,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-114.166.243.173
+- name: VPNGate-JP-219.54.205.137
   type: openvpn
-  server: 114.166.243.173
-  port: 1767
+  server: 219.54.205.137
+  port: 1600
   proto: udp
   username: vpn
   password: vpn
@@ -193,10 +193,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-TH-184.82.218.122
+- name: VPNGate-JP-117.55.102.58
   type: openvpn
-  server: 184.82.218.122
-  port: 1631
+  server: 117.55.102.58
+  port: 1403
   proto: udp
   username: vpn
   password: vpn
@@ -206,10 +206,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-153.135.6.164
+- name: VPNGate-TH-27.130.4.19
   type: openvpn
-  server: 153.135.6.164
-  port: 1512
+  server: 27.130.4.19
+  port: 1606
   proto: udp
   username: vpn
   password: vpn
@@ -219,10 +219,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-121.107.70.142
+- name: VPNGate-JP-60.142.245.177
   type: openvpn
-  server: 121.107.70.142
-  port: 1747
+  server: 60.142.245.177
+  port: 1925
   proto: udp
   username: vpn
   password: vpn
@@ -232,10 +232,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-AU-203.220.62.136
+- name: VPNGate-JP-60.120.155.56
   type: openvpn
-  server: 203.220.62.136
-  port: 1222
+  server: 60.120.155.56
+  port: 1448
   proto: udp
   username: vpn
   password: vpn
@@ -245,10 +245,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-221.44.205.161
+- name: VPNGate-TH-184.82.149.64
   type: openvpn
-  server: 221.44.205.161
-  port: 1692
+  server: 184.82.149.64
+  port: 1964
   proto: udp
   username: vpn
   password: vpn
@@ -258,10 +258,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-126.117.114.178
+- name: VPNGate-JP-122.134.216.49
   type: openvpn
-  server: 126.117.114.178
-  port: 1686
+  server: 122.134.216.49
+  port: 1270
   proto: udp
   username: vpn
   password: vpn
@@ -271,10 +271,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-TH-27.130.87.142
+- name: VPNGate-JP-126.34.226.9
   type: openvpn
-  server: 27.130.87.142
-  port: 1770
+  server: 126.34.226.9
+  port: 1662
   proto: udp
   username: vpn
   password: vpn
@@ -284,10 +284,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-118.154.231.254
+- name: VPNGate-JP-114.181.167.143
   type: openvpn
-  server: 118.154.231.254
-  port: 1893
+  server: 114.181.167.143
+  port: 995
   proto: udp
   username: vpn
   password: vpn
@@ -297,10 +297,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-TH-27.130.86.163
+- name: VPNGate-JP-60.36.27.254
   type: openvpn
-  server: 27.130.86.163
-  port: 1457
+  server: 60.36.27.254
+  port: 1475
   proto: udp
   username: vpn
   password: vpn
@@ -310,10 +310,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-US-52.192.177.54
+- name: VPNGate-US-47.185.14.157
   type: openvpn
-  server: 52.192.177.54
-  port: 1752
+  server: 47.185.14.157
+  port: 1640
   proto: udp
   username: vpn
   password: vpn
@@ -323,10 +323,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-133.32.233.45
+- name: VPNGate-JP-180.199.37.238
   type: openvpn
-  server: 133.32.233.45
-  port: 8590
+  server: 180.199.37.238
+  port: 1445
   proto: udp
   username: vpn
   password: vpn
@@ -336,10 +336,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-126.214.203.87
+- name: VPNGate-JP-126.1.52.210
   type: openvpn
-  server: 126.214.203.87
-  port: 1287
+  server: 126.1.52.210
+  port: 1590
   proto: udp
   username: vpn
   password: vpn
@@ -349,9 +349,9 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-219.100.37.194
+- name: VPNGate-JP-219.100.37.208
   type: openvpn
-  server: 219.100.37.194
+  server: 219.100.37.208
   port: 443
   proto: udp
   username: vpn
@@ -362,10 +362,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-223.133.172.21
+- name: VPNGate-JP-180.198.4.171
   type: openvpn
-  server: 223.133.172.21
-  port: 1735
+  server: 180.198.4.171
+  port: 1411
   proto: udp
   username: vpn
   password: vpn
@@ -375,10 +375,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-60.96.38.196
+- name: VPNGate-JP-219.100.37.57
   type: openvpn
-  server: 60.96.38.196
-  port: 1761
+  server: 219.100.37.57
+  port: 443
   proto: udp
   username: vpn
   password: vpn
@@ -388,10 +388,10 @@ proxies:
   auth: SHA1
   data-ciphers:
   - AES-128-CBC
-- name: VPNGate-JP-126.125.123.228
+- name: VPNGate-JP-150.31.141.239
   type: openvpn
-  server: 126.125.123.228
-  port: 1458
+  server: 150.31.141.239
+  port: 1228
   proto: udp
   username: vpn
   password: vpn
@@ -405,36 +405,36 @@ proxy-groups:
 - name: VPNGate Auto
   type: url-test
   proxies:
-  - VPNGate-JP-121.80.99.217
-  - VPNGate-KR-61.75.19.150
-  - VPNGate-JP-182.170.170.150
-  - VPNGate-JP-112.69.10.38
-  - VPNGate-JP-219.104.84.18
-  - VPNGate-JP-182.166.27.77
-  - VPNGate-JP-153.137.133.180
-  - VPNGate-JP-111.234.171.25
-  - VPNGate-JP-39.110.15.218
-  - VPNGate-FR-88.187.43.71
-  - VPNGate-JP-133.123.1.153
+  - VPNGate-JP-180.146.49.167
+  - VPNGate-HR-150.40.105.24
+  - VPNGate-DE-5.175.252.2
+  - VPNGate-JP-131.147.221.99
+  - VPNGate-TW-114.43.172.8
+  - VPNGate-JP-110.67.129.31
+  - VPNGate-US-64.44.31.151
+  - VPNGate-US-192.184.239.25
+  - VPNGate-JP-43.233.167.115
+  - VPNGate-JP-116.12.3.63
+  - VPNGate-TH-27.130.209.204
   - VPNGate-RO-217.138.212.62
-  - VPNGate-TH-124.120.20.23
-  - VPNGate-JP-114.166.243.173
-  - VPNGate-TH-184.82.218.122
-  - VPNGate-JP-153.135.6.164
-  - VPNGate-JP-121.107.70.142
-  - VPNGate-AU-203.220.62.136
-  - VPNGate-JP-221.44.205.161
-  - VPNGate-JP-126.117.114.178
-  - VPNGate-TH-27.130.87.142
-  - VPNGate-JP-118.154.231.254
-  - VPNGate-TH-27.130.86.163
-  - VPNGate-US-52.192.177.54
-  - VPNGate-JP-133.32.233.45
-  - VPNGate-JP-126.214.203.87
-  - VPNGate-JP-219.100.37.194
-  - VPNGate-JP-223.133.172.21
-  - VPNGate-JP-60.96.38.196
-  - VPNGate-JP-126.125.123.228
+  - VPNGate-JP-110.1.221.88
+  - VPNGate-JP-219.54.205.137
+  - VPNGate-JP-117.55.102.58
+  - VPNGate-TH-27.130.4.19
+  - VPNGate-JP-60.142.245.177
+  - VPNGate-JP-60.120.155.56
+  - VPNGate-TH-184.82.149.64
+  - VPNGate-JP-122.134.216.49
+  - VPNGate-JP-126.34.226.9
+  - VPNGate-JP-114.181.167.143
+  - VPNGate-JP-60.36.27.254
+  - VPNGate-US-47.185.14.157
+  - VPNGate-JP-180.199.37.238
+  - VPNGate-JP-126.1.52.210
+  - VPNGate-JP-219.100.37.208
+  - VPNGate-JP-180.198.4.171
+  - VPNGate-JP-219.100.37.57
+  - VPNGate-JP-150.31.141.239
   url: https://www.gstatic.com/generate_204
   interval: 600
   tolerance: 150
@@ -442,35 +442,35 @@ proxy-groups:
   type: select
   proxies:
   - VPNGate Auto
-  - VPNGate-JP-121.80.99.217
-  - VPNGate-KR-61.75.19.150
-  - VPNGate-JP-182.170.170.150
-  - VPNGate-JP-112.69.10.38
-  - VPNGate-JP-219.104.84.18
-  - VPNGate-JP-182.166.27.77
-  - VPNGate-JP-153.137.133.180
-  - VPNGate-JP-111.234.171.25
-  - VPNGate-JP-39.110.15.218
-  - VPNGate-FR-88.187.43.71
-  - VPNGate-JP-133.123.1.153
+  - VPNGate-JP-180.146.49.167
+  - VPNGate-HR-150.40.105.24
+  - VPNGate-DE-5.175.252.2
+  - VPNGate-JP-131.147.221.99
+  - VPNGate-TW-114.43.172.8
+  - VPNGate-JP-110.67.129.31
+  - VPNGate-US-64.44.31.151
+  - VPNGate-US-192.184.239.25
+  - VPNGate-JP-43.233.167.115
+  - VPNGate-JP-116.12.3.63
+  - VPNGate-TH-27.130.209.204
   - VPNGate-RO-217.138.212.62
-  - VPNGate-TH-124.120.20.23
-  - VPNGate-JP-114.166.243.173
-  - VPNGate-TH-184.82.218.122
-  - VPNGate-JP-153.135.6.164
-  - VPNGate-JP-121.107.70.142
-  - VPNGate-AU-203.220.62.136
-  - VPNGate-JP-221.44.205.161
-  - VPNGate-JP-126.117.114.178
-  - VPNGate-TH-27.130.87.142
-  - VPNGate-JP-118.154.231.254
-  - VPNGate-TH-27.130.86.163
-  - VPNGate-US-52.192.177.54
-  - VPNGate-JP-133.32.233.45
-  - VPNGate-JP-126.214.203.87
-  - VPNGate-JP-219.100.37.194
-  - VPNGate-JP-223.133.172.21
-  - VPNGate-JP-60.96.38.196
-  - VPNGate-JP-126.125.123.228
+  - VPNGate-JP-110.1.221.88
+  - VPNGate-JP-219.54.205.137
+  - VPNGate-JP-117.55.102.58
+  - VPNGate-TH-27.130.4.19
+  - VPNGate-JP-60.142.245.177
+  - VPNGate-JP-60.120.155.56
+  - VPNGate-TH-184.82.149.64
+  - VPNGate-JP-122.134.216.49
+  - VPNGate-JP-126.34.226.9
+  - VPNGate-JP-114.181.167.143
+  - VPNGate-JP-60.36.27.254
+  - VPNGate-US-47.185.14.157
+  - VPNGate-JP-180.199.37.238
+  - VPNGate-JP-126.1.52.210
+  - VPNGate-JP-219.100.37.208
+  - VPNGate-JP-180.198.4.171
+  - VPNGate-JP-219.100.37.57
+  - VPNGate-JP-150.31.141.239
 rules:
 - MATCH,VPNGate Auto
